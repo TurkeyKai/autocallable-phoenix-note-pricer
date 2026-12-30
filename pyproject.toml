@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autocallable-phoenix-note-pricer"
+version = "0.1.0"
+description = "Zero-dependency Phoenix Autocallable Structured Note (Memory Coupon & Knock-In Barrier) Monte Carlo pricer with LM Studio."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Kai Teng (TurkeyKai)" }]
+dependencies = []
+
+[project.scripts]
+autocallable-phoenix-note-pricer = "phoenix_pricer.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
